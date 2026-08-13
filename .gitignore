@@ -11,8 +11,10 @@ models/
 *.txt
 *.pkl
 *.pt
+*.pth
 *.bin
 *.safetensors
+*.pdf
 
 # Generated results
 validation_output*/
@@ -37,3 +39,7 @@ __pycache__/
 # OS
 .DS_Store
 Thumbs.db
+
+# Allow dependency manifests and documentation
+!README.md
+!**/requirements.txt

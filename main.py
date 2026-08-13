@@ -11,8 +11,8 @@ import sys
 from pathlib import Path
 from datetime import datetime
 
-# Add the validation_modules to the path
-sys.path.insert(0, str(Path(__file__).parent))
+# Add the validation_modules package to the path
+sys.path.insert(0, str(Path(__file__).parent / "validation_modules"))
 
 from validation_modules.validator import DistributedSpringValidator
 
