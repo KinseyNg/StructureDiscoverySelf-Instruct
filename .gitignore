@@ -1,0 +1,39 @@
+# Data and model artifacts
+datasource/
+data/
+datasets/
+output/
+logs/
+checkpoints/
+models/
+*.json
+*.csv
+*.txt
+*.pkl
+*.pt
+*.bin
+*.safetensors
+
+# Generated results
+validation_output*/
+generatingroute*/
+ablation/output*/
+ablation/datasets/
+ablation/runs*/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
