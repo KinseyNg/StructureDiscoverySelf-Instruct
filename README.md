@@ -7,10 +7,6 @@ seed-dialog extraction, Self-Instruct dataset generation, SLM fine-tuning,
 validation, live HTTP emulation, ablation studies, and the metric-analysis
 scripts used to produce the paper's tables and figures.
 
-> **Note:** The repository contains code only. Datasets, model weights, logs,
-> and generated results are excluded by `.gitignore` and must be produced by
-> running the scripts.
-
 ## Repository layout
 
 | Directory / File | Purpose |
