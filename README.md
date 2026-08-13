@@ -65,6 +65,3 @@ cd ablation
 python run_ablation.py --dry-run --stage all
 ```
 
-## Citation
-
-If you use this code, please cite the accompanying paper.
